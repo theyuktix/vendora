@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "18558551673",
+    "project_id": "cafeteria-multivendor-dev",
+    "storage_bucket": "cafeteria-multivendor-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18558551673:android:47fdccd786feb77717f6a8",
+        "android_client_info": {
+          "package_name": "com.example.cafeteria.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf1XkAlTiqbASFdMNoQlLhbJZm1sQJi7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18558551673:android:84d019c2c72e77dc17f6a8",
+        "android_client_info": {
+          "package_name": "com.example.vendora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf1XkAlTiqbASFdMNoQlLhbJZm1sQJi7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
